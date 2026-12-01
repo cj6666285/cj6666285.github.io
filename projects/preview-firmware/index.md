@@ -1,6 +1,6 @@
 ---
 title: "嵌入式软件项目：从需求到驱动与系统设计"
-category: "嵌入式"
+category: "嵌入式项目"
 discipline: "软件"
 preview: true
 cover: "./images/firmware.svg"

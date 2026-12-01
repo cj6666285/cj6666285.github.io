@@ -1,6 +1,6 @@
 ---
 title: "你的项目名称"
-category: "嵌入式"
+category: "嵌入式项目"
 date: "2026-11-26"
 status: "进行中"
 discipline: "软硬件"

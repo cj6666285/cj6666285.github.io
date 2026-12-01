@@ -1,6 +1,6 @@
 ---
 title: "采样与通信记录：从信号接入到稳定的数据链路"
-category: "嵌入式"
+category: "嵌入式项目"
 discipline: "软件"
 preview: true
 cover: "./images/signal.svg"

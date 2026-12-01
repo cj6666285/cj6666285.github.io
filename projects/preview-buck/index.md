@@ -1,6 +1,6 @@
 ---
 title: "电源设计记录：BUCK 方案、采样与闭环控制"
-category: "电源"
+category: "电路知识"
 discipline: "软硬件"
 preview: true
 cover: "./images/schematic.svg"

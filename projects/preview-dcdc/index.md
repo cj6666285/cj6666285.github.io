@@ -1,6 +1,6 @@
 ---
 title: "DC–DC 电源记录：选型计算、布局与测试"
-category: "电源"
+category: "电路知识"
 discipline: "硬件"
 preview: true
 cover: "./images/chip.svg"

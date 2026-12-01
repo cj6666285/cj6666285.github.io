@@ -1,6 +1,6 @@
 ---
 title: "控制系统记录：模型、策略与实验验证"
-category: "电源"
+category: "电路知识"
 discipline: "软硬件"
 preview: true
 cover: "./images/system.svg"

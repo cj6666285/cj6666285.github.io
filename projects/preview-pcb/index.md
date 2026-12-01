@@ -1,6 +1,6 @@
 ---
 title: "硬件设计记录：原理图、PCB 与第一版上电"
-category: "嵌入式"
+category: "嵌入式项目"
 discipline: "硬件"
 preview: true
 cover: "./images/circuit.svg"

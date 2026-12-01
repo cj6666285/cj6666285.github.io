@@ -1,6 +1,6 @@
 ---
 title: "26年电赛H题"
-category: "嵌入式"
+category: "嵌入式项目"
 date: "2026-11-28"
 status: "功能与算法说明"
 discipline: "软硬件"

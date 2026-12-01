@@ -1,6 +1,6 @@
 ---
 title: "二十一届智能车飞檐走壁"
-category: "嵌入式"
+category: "嵌入式项目"
 date: "2026-11-26"
 status: "算法记录"
 discipline: "软硬件"
